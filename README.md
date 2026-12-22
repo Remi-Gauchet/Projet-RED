@@ -1,22 +1,36 @@
 # Projet-RED
 
-        [ INSTALLATION ] Sur le terminal de votre éditeur de code tapez :
-        git clone https://github.com/Remi-Gauchet/Projet-RED
-        puis tapez :
-        go mod download
+## Présentation
+Mini-jeu narratif RPG héroic-fantasy, entièrement jouable dans le terminal, et développé dans le cadre de notre piscine d'intégration à Ynov Paris. <br>
+Vous incarnez selon votre choix un elfe, un nain ou un humain et part explorer une ville et ses alentours. <br>
+Découvrirez-vous l'origine de la magie noire qui s'est répendue sur ces contrées ?
 
+## Aperçu
+![Entrée](captures/entree-village.png)
+![Auberge](captures/auverge.png)
+![Combat](captures/combat.png)
+![Discussion](captures/discussion.png)
 
-Pour lancer le jeu, ouvrez un terminal à la racine de Projet RED
-On vous conseille d'ouvrir le jeu à travers le terminal standard de Windows (ça lag moins).
+## Installation
+
+```bash
+git clone https://github.com/Remi-Gauchet/Projet-RED
+go mod download
+```
+
+## Lancement
+- Pour lancer le jeu, ouvrez un terminal à la racine de Projet RED. <br>
+Nous vous conseillons le terminal standard de Windows.
 
 puis tapez
+```bash
 go run .
+```
 
-Quand vous lancez le jeu, vous devez dézoomer un peu pour ajuster la taille des images à la taille de votre appareil.
-Quand la première image apparait trouble, dézoomez une ou plusieurs fois avec :
+- Une fois le jeu lancé, dézoomez plusieurs fois. <br>
 Ctrl + Molette souris
 
-
-Si vous êtes perdu dans le jeu :
-Accédez au menu, et affichez les informations de votre personnage.
-Un indice vous indiquera quoi faire.
+## Astuce
+Si vous êtes perdu dans le jeu : <br>
+Accédez au menu, et affichez les informations de votre personnage. <br>
+Un indice vous indiquera quoi faire !
